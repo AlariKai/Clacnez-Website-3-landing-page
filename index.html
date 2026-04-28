@@ -22,7 +22,7 @@
   </script>
   <style>
     * { scroll-behavior: smooth; margin: 0; padding: 0; box-sizing: border-box; }
-    body { font-family: 'Inter', sans-serif; background: #050509; color: #e2e8f0; overflow-x: hidden; }
+    body { font-family: 'Inter', sans-serif; background: #0a1628; color: #e2e8f0; overflow-x: hidden; }
     .font-display { font-family: 'Plus Jakarta Sans', sans-serif; }
 
     /* === PARTICLE CANVAS === */
@@ -45,25 +45,25 @@
     }
     .nebula-1 {
       width: 600px; height: 600px;
-      background: radial-gradient(circle, rgba(99,102,241,0.08), transparent 70%);
+      background: radial-gradient(circle, rgba(99,102,241,0.1), transparent 70%);
       top: -10%; left: -5%;
       animation: nebulaDrift1 25s ease-in-out infinite;
     }
     .nebula-2 {
       width: 500px; height: 500px;
-      background: radial-gradient(circle, rgba(139,92,246,0.06), transparent 70%);
+      background: radial-gradient(circle, rgba(139,92,246,0.08), transparent 70%);
       top: 40%; right: -10%;
       animation: nebulaDrift2 30s ease-in-out infinite;
     }
     .nebula-3 {
       width: 700px; height: 700px;
-      background: radial-gradient(circle, rgba(59,130,246,0.05), transparent 70%);
+      background: radial-gradient(circle, rgba(59,130,246,0.07), transparent 70%);
       bottom: -15%; left: 30%;
       animation: nebulaDrift3 35s ease-in-out infinite;
     }
     .nebula-4 {
       width: 400px; height: 400px;
-      background: radial-gradient(circle, rgba(168,85,247,0.07), transparent 70%);
+      background: radial-gradient(circle, rgba(168,85,247,0.09), transparent 70%);
       top: 60%; left: 10%;
       animation: nebulaDrift4 20s ease-in-out infinite;
     }
@@ -89,18 +89,18 @@
     /* === MESH GRADIENT BACKGROUNDS === */
     .mesh-hero {
       background:
-        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99,102,241,0.12), transparent),
-        radial-gradient(ellipse 60% 40% at 80% 50%, rgba(139,92,246,0.06), transparent),
+        radial-gradient(ellipse 80% 50% at 50% -20%, rgba(99,102,241,0.14), transparent),
+        radial-gradient(ellipse 60% 40% at 80% 50%, rgba(59,130,246,0.08), transparent),
         transparent;
     }
     .mesh-features {
       background:
-        radial-gradient(ellipse 60% 50% at 80% 0%, rgba(139,92,246,0.05), transparent),
+        radial-gradient(ellipse 60% 50% at 80% 0%, rgba(59,130,246,0.07), transparent),
         transparent;
     }
     .mesh-cta {
       background:
-        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(99,102,241,0.15), transparent),
+        radial-gradient(ellipse 80% 60% at 50% 50%, rgba(99,102,241,0.18), transparent),
         transparent;
     }
 
@@ -162,22 +162,22 @@
 
     /* === GLASS === */
     .glass {
-      background: rgba(255,255,255,0.03);
+      background: rgba(255,255,255,0.04);
       backdrop-filter: blur(20px);
       -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255,255,255,0.06);
+      border: 1px solid rgba(255,255,255,0.07);
     }
     .glass-strong {
-      background: rgba(255,255,255,0.05);
+      background: rgba(255,255,255,0.06);
       backdrop-filter: blur(30px);
       -webkit-backdrop-filter: blur(30px);
-      border: 1px solid rgba(255,255,255,0.08);
+      border: 1px solid rgba(255,255,255,0.09);
     }
 
     /* === CARDS === */
     .feature-card {
-      background: rgba(255,255,255,0.02);
-      border: 1px solid rgba(255,255,255,0.06);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
       border-radius: 20px;
       transition: all 0.5s cubic-bezier(0.16,1,0.3,1);
       position: relative;
@@ -194,8 +194,8 @@
     }
     .feature-card:hover::before { opacity: 1; }
     .feature-card:hover {
-      background: rgba(255,255,255,0.04);
-      border-color: rgba(99,102,241,0.15);
+      background: rgba(255,255,255,0.05);
+      border-color: rgba(99,102,241,0.18);
       transform: translateY(-8px);
       box-shadow: 0 20px 60px -15px rgba(99,102,241,0.15);
     }
@@ -206,8 +206,8 @@
     .f-icon { transition: all 0.5s cubic-bezier(0.16,1,0.3,1); }
 
     .bento-card {
-      background: rgba(255,255,255,0.02);
-      border: 1px solid rgba(255,255,255,0.06);
+      background: rgba(255,255,255,0.03);
+      border: 1px solid rgba(255,255,255,0.07);
       border-radius: 24px;
       transition: all 0.5s cubic-bezier(0.16,1,0.3,1);
       position: relative;
@@ -219,7 +219,7 @@
       inset: 0;
       border-radius: 24px;
       padding: 1px;
-      background: linear-gradient(135deg, rgba(99,102,241,0.2), transparent 50%, rgba(139,92,246,0.1));
+      background: linear-gradient(135deg, rgba(99,102,241,0.25), transparent 50%, rgba(59,130,246,0.15));
       -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
       -webkit-mask-composite: xor;
       mask-composite: exclude;
@@ -229,7 +229,7 @@
     }
     .bento-card:hover::before { opacity: 1; }
     .bento-card:hover {
-      background: rgba(255,255,255,0.04);
+      background: rgba(255,255,255,0.05);
       transform: translateY(-4px);
     }
 
@@ -265,14 +265,14 @@
     .btn-glow:hover::after { opacity: 1; }
 
     .btn-ghost {
-      border: 1px solid rgba(255,255,255,0.1);
+      border: 1px solid rgba(255,255,255,0.12);
       color: #c7d2fe;
-      background: rgba(255,255,255,0.03);
+      background: rgba(255,255,255,0.04);
       transition: all 0.4s cubic-bezier(0.16,1,0.3,1);
     }
     .btn-ghost:hover {
-      border-color: rgba(99,102,241,0.3);
-      background: rgba(99,102,241,0.08);
+      border-color: rgba(99,102,241,0.35);
+      background: rgba(99,102,241,0.1);
       color: white;
       transform: translateY(-2px);
     }
@@ -309,7 +309,7 @@
     .mobile-menu.open { transform: translateY(0); }
 
     .dashboard-glow {
-      box-shadow: 0 0 80px -20px rgba(99,102,241,0.25), 0 0 160px -40px rgba(139,92,246,0.1), 0 25px 50px -12px rgba(0,0,0,0.4);
+      box-shadow: 0 0 80px -20px rgba(99,102,241,0.25), 0 0 160px -40px rgba(59,130,246,0.15), 0 25px 50px -12px rgba(0,0,0,0.5);
     }
 
     .stat-item { position: relative; }
@@ -346,7 +346,7 @@
       content: '';
       position: absolute; inset: 1px;
       border-radius: 27px;
-      background: #0a0a14;
+      background: #0f1f35;
       z-index: -1;
     }
 
@@ -355,8 +355,8 @@
 
     .grid-pattern {
       background-image:
-        linear-gradient(rgba(255,255,255,0.015) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255,255,255,0.015) 1px, transparent 1px);
+        linear-gradient(rgba(255,255,255,0.018) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(255,255,255,0.018) 1px, transparent 1px);
       background-size: 60px 60px;
     }
 
@@ -364,7 +364,7 @@
       content: '';
       position: fixed;
       inset: 0;
-      opacity: 0.012;
+      opacity: 0.015;
       background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 256 256' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.9' numOctaves='4' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E");
       pointer-events: none;
       z-index: 1;
@@ -374,7 +374,6 @@
     .toast-msg { transform: translateX(120%); opacity: 0; transition: all 0.5s cubic-bezier(0.16,1,0.3,1); }
     .toast-msg.show { transform: translateX(0); opacity: 1; }
 
-    /* All content sits above particles */
     nav, main, footer, section { position: relative; z-index: 2; }
 
     @media (max-width: 768px) {
@@ -383,27 +382,24 @@
     }
 
     ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: #050509; }
+    ::-webkit-scrollbar-track { background: #0a1628; }
     ::-webkit-scrollbar-thumb { background: rgba(99,102,241,0.3); border-radius: 3px; }
     ::-webkit-scrollbar-thumb:hover { background: rgba(99,102,241,0.5); }
   </style>
 </head>
 <body class="noise grid-pattern">
 
-  <!-- Live Particle Background -->
   <canvas id="particle-canvas"></canvas>
 
-  <!-- Floating Nebula Clouds -->
   <div class="nebula nebula-1"></div>
   <div class="nebula nebula-2"></div>
   <div class="nebula nebula-3"></div>
   <div class="nebula nebula-4"></div>
 
-  <!-- Toast -->
   <div id="toast-container" class="toast-container"></div>
 
   <!-- Nav -->
-  <nav id="navbar" class="fixed top-0 left-0 right-0 z-[100] nav-blur bg-[#050509]/70 border-b border-white/[0.04] transition-all duration-500">
+  <nav id="navbar" class="fixed top-0 left-0 right-0 z-[100] nav-blur bg-[#0a1628]/70 border-b border-white/[0.05] transition-all duration-500">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="flex items-center justify-between h-16 lg:h-[72px]">
         <a href="#" class="flex items-center gap-2.5 group">
@@ -449,12 +445,12 @@
         <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-3 h-3 rounded-full bg-indigo-500/30 blur-[1px]"></div>
       </div>
       <div class="absolute inset-[-40px] animate-spin-slow" style="animation-direction:reverse; animation-duration:25s;">
-        <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-purple-500/40 blur-[1px]"></div>
+        <div class="absolute top-0 left-1/2 -translate-x-1/2 -translate-y-1/2 w-2 h-2 rounded-full bg-blue-500/40 blur-[1px]"></div>
       </div>
     </div>
 
-    <div class="absolute right-[8%] top-[15%] w-[400px] h-[400px] bg-indigo-500/[0.03] animate-morph pointer-events-none"></div>
-    <div class="absolute left-[5%] bottom-[10%] w-[300px] h-[300px] bg-purple-500/[0.02] animate-morph pointer-events-none" style="animation-delay:4s;"></div>
+    <div class="absolute right-[8%] top-[15%] w-[400px] h-[400px] bg-indigo-500/[0.04] animate-morph pointer-events-none"></div>
+    <div class="absolute left-[5%] bottom-[10%] w-[300px] h-[300px] bg-blue-500/[0.03] animate-morph pointer-events-none" style="animation-delay:4s;"></div>
 
     <div class="max-w-7xl mx-auto px-6 lg:px-8 w-full relative z-10">
       <div class="grid lg:grid-cols-2 gap-12 lg:gap-20 items-center">
@@ -472,7 +468,7 @@
             <span class="gradient-text-1">Best Accounting Software For</span><br>
             <span class="gradient-text-2">Small & Medium Business</span>
           </h1>
-          <p class="animate-fade-up delay-300 text-base lg:text-[1.1rem] text-gray-500 leading-relaxed mb-10 max-w-lg font-light">
+          <p class="animate-fade-up delay-300 text-base lg:text-[1.1rem] text-gray-400 leading-relaxed mb-10 max-w-lg font-light">
             Streamline your financial operations with user-friendly tools, real-time insights, tax report generation, multi-currency support and more — all at unbeatable value.
           </p>
           <div class="animate-fade-up delay-400 flex flex-wrap gap-4 mb-8">
@@ -485,11 +481,11 @@
           </div>
           <div class="animate-fade-up delay-500 flex items-center gap-6">
             <div class="flex -space-x-2">
-              <img src="https://picsum.photos/seed/u1x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#050509] object-cover" alt="">
-              <img src="https://picsum.photos/seed/u2x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#050509] object-cover" alt="">
-              <img src="https://picsum.photos/seed/u3x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#050509] object-cover" alt="">
-              <img src="https://picsum.photos/seed/u4x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#050509] object-cover" alt="">
-              <div class="w-8 h-8 rounded-full border-2 border-[#050509] bg-indigo-500/20 flex items-center justify-center"><span class="text-[9px] font-bold text-indigo-400">+2K</span></div>
+              <img src="https://picsum.photos/seed/u1x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#0a1628] object-cover" alt="">
+              <img src="https://picsum.photos/seed/u2x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#0a1628] object-cover" alt="">
+              <img src="https://picsum.photos/seed/u3x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#0a1628] object-cover" alt="">
+              <img src="https://picsum.photos/seed/u4x/64/64.jpg" class="w-8 h-8 rounded-full border-2 border-[#0a1628] object-cover" alt="">
+              <div class="w-8 h-8 rounded-full border-2 border-[#0a1628] bg-indigo-500/20 flex items-center justify-center"><span class="text-[9px] font-bold text-indigo-400">+2K</span></div>
             </div>
             <div>
               <div class="flex gap-0.5 mb-0.5">
@@ -505,35 +501,35 @@
         </div>
 
         <div class="animate-fade-up delay-600 relative" style="perspective:1200px;">
-          <div class="dashboard-glow rounded-2xl overflow-hidden bg-[#0c0c18] border border-white/[0.06] animate-float-slow relative z-10">
-            <div class="flex items-center gap-2 px-4 py-3 border-b border-white/[0.05] bg-[#0a0a14]">
+          <div class="dashboard-glow rounded-2xl overflow-hidden bg-[#0f1f35] border border-white/[0.07] animate-float-slow relative z-10">
+            <div class="flex items-center gap-2 px-4 py-3 border-b border-white/[0.06] bg-[#0d1a2e]">
               <div class="w-[10px] h-[10px] rounded-full bg-red-500/60"></div>
               <div class="w-[10px] h-[10px] rounded-full bg-yellow-500/60"></div>
               <div class="w-[10px] h-[10px] rounded-full bg-green-500/60"></div>
-              <div class="ml-3 flex-1 h-6 bg-white/[0.03] rounded-lg flex items-center px-3 border border-white/[0.04]">
+              <div class="ml-3 flex-1 h-6 bg-white/[0.04] rounded-lg flex items-center px-3 border border-white/[0.05]">
                 <iconify-icon icon="solar:lock-linear" class="text-gray-600 text-[10px] mr-1.5"></iconify-icon>
                 <span class="text-[10px] text-gray-600 font-mono">app.clacnez.com/dashboard</span>
               </div>
             </div>
             <div class="p-4 lg:p-5">
               <div class="grid grid-cols-3 gap-2.5 mb-4">
-                <div class="bg-white/[0.03] rounded-xl p-3 border border-white/[0.04]">
-                  <p class="text-[9px] text-gray-600 font-medium uppercase tracking-wider mb-1.5">Revenue</p>
+                <div class="bg-white/[0.04] rounded-xl p-3 border border-white/[0.05]">
+                  <p class="text-[9px] text-gray-500 font-medium uppercase tracking-wider mb-1.5">Revenue</p>
                   <p class="text-sm font-bold text-white font-display">$124.5K</p>
                   <div class="flex items-center gap-1 mt-1"><iconify-icon icon="solar:arrow-up-linear" class="text-emerald-400 text-[9px]"></iconify-icon><span class="text-[9px] text-emerald-400 font-semibold">12.5%</span></div>
                 </div>
-                <div class="bg-white/[0.03] rounded-xl p-3 border border-white/[0.04]">
-                  <p class="text-[9px] text-gray-600 font-medium uppercase tracking-wider mb-1.5">Expenses</p>
+                <div class="bg-white/[0.04] rounded-xl p-3 border border-white/[0.05]">
+                  <p class="text-[9px] text-gray-500 font-medium uppercase tracking-wider mb-1.5">Expenses</p>
                   <p class="text-sm font-bold text-white font-display">$43.2K</p>
                   <div class="flex items-center gap-1 mt-1"><iconify-icon icon="solar:arrow-up-linear" class="text-red-400 text-[9px]"></iconify-icon><span class="text-[9px] text-red-400 font-semibold">3.2%</span></div>
                 </div>
-                <div class="bg-white/[0.03] rounded-xl p-3 border border-white/[0.04]">
-                  <p class="text-[9px] text-gray-600 font-medium uppercase tracking-wider mb-1.5">Net Profit</p>
+                <div class="bg-white/[0.04] rounded-xl p-3 border border-white/[0.05]">
+                  <p class="text-[9px] text-gray-500 font-medium uppercase tracking-wider mb-1.5">Net Profit</p>
                   <p class="text-sm font-bold text-indigo-400 font-display">$81.2K</p>
                   <div class="flex items-center gap-1 mt-1"><iconify-icon icon="solar:arrow-up-linear" class="text-emerald-400 text-[9px]"></iconify-icon><span class="text-[9px] text-emerald-400 font-semibold">18.7%</span></div>
                 </div>
               </div>
-              <div class="bg-white/[0.02] rounded-xl p-4 border border-white/[0.04] mb-4">
+              <div class="bg-white/[0.03] rounded-xl p-4 border border-white/[0.05] mb-4">
                 <div class="flex items-center justify-between mb-4">
                   <p class="text-[11px] font-semibold text-gray-400">Revenue Overview</p>
                   <div class="flex gap-1">
@@ -543,55 +539,55 @@
                 </div>
                 <svg viewBox="0 0 400 100" class="w-full">
                   <defs>
-                    <linearGradient id="cg1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.2"/><stop offset="100%" style="stop-color:#6366f1;stop-opacity:0"/></linearGradient>
+                    <linearGradient id="cg1" x1="0%" y1="0%" x2="0%" y2="100%"><stop offset="0%" style="stop-color:#6366f1;stop-opacity:0.25"/><stop offset="100%" style="stop-color:#6366f1;stop-opacity:0"/></linearGradient>
                     <linearGradient id="lg1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" style="stop-color:#6366f1"/><stop offset="50%" style="stop-color:#8b5cf6"/><stop offset="100%" style="stop-color:#a78bfa"/></linearGradient>
                   </defs>
                   <path d="M0,75 Q50,70 100,60 T200,45 T300,30 T400,15 L400,100 L0,100 Z" fill="url(#cg1)"/>
                   <path d="M0,75 Q50,70 100,60 T200,45 T300,30 T400,15" fill="none" stroke="url(#lg1)" stroke-width="2" stroke-linecap="round"/>
                   <circle cx="400" cy="15" r="3" fill="#a78bfa"/><circle cx="400" cy="15" r="6" fill="#a78bfa" opacity="0.2"/>
-                  <text x="0" y="96" fill="#374151" font-size="8" font-family="Inter">Jan</text>
-                  <text x="65" y="96" fill="#374151" font-size="8" font-family="Inter">Mar</text>
-                  <text x="140" y="96" fill="#374151" font-size="8" font-family="Inter">May</text>
-                  <text x="215" y="96" fill="#374151" font-size="8" font-family="Inter">Jul</text>
-                  <text x="290" y="96" fill="#374151" font-size="8" font-family="Inter">Sep</text>
-                  <text x="370" y="96" fill="#374151" font-size="8" font-family="Inter">Nov</text>
+                  <text x="0" y="96" fill="#475569" font-size="8" font-family="Inter">Jan</text>
+                  <text x="65" y="96" fill="#475569" font-size="8" font-family="Inter">Mar</text>
+                  <text x="140" y="96" fill="#475569" font-size="8" font-family="Inter">May</text>
+                  <text x="215" y="96" fill="#475569" font-size="8" font-family="Inter">Jul</text>
+                  <text x="290" y="96" fill="#475569" font-size="8" font-family="Inter">Sep</text>
+                  <text x="370" y="96" fill="#475569" font-size="8" font-family="Inter">Nov</text>
                 </svg>
               </div>
               <div class="grid grid-cols-5 gap-2.5">
-                <div class="col-span-3 bg-white/[0.02] rounded-xl p-3 border border-white/[0.04]">
-                  <p class="text-[9px] text-gray-600 font-medium uppercase tracking-wider mb-2.5">Recent</p>
+                <div class="col-span-3 bg-white/[0.03] rounded-xl p-3 border border-white/[0.05]">
+                  <p class="text-[9px] text-gray-500 font-medium uppercase tracking-wider mb-2.5">Recent</p>
                   <div class="space-y-2.5">
                     <div class="flex items-center gap-2">
                       <div class="w-6 h-6 rounded-lg bg-emerald-500/10 flex items-center justify-center"><iconify-icon icon="solar:arrow-down-linear" class="text-emerald-400 text-[10px]"></iconify-icon></div>
-                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Payment received</p><p class="text-[8px] text-gray-600">2 min ago</p></div>
+                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Payment received</p><p class="text-[8px] text-gray-500">2 min ago</p></div>
                       <span class="text-[10px] font-bold text-emerald-400">+$2,400</span>
                     </div>
                     <div class="flex items-center gap-2">
                       <div class="w-6 h-6 rounded-lg bg-red-500/10 flex items-center justify-center"><iconify-icon icon="solar:arrow-up-linear" class="text-red-400 text-[10px]"></iconify-icon></div>
-                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Cloud hosting</p><p class="text-[8px] text-gray-600">1 hour ago</p></div>
+                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Cloud hosting</p><p class="text-[8px] text-gray-500">1 hour ago</p></div>
                       <span class="text-[10px] font-bold text-red-400">-$350</span>
                     </div>
                     <div class="flex items-center gap-2">
                       <div class="w-6 h-6 rounded-lg bg-emerald-500/10 flex items-center justify-center"><iconify-icon icon="solar:arrow-down-linear" class="text-emerald-400 text-[10px]"></iconify-icon></div>
-                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Invoice #1042</p><p class="text-[8px] text-gray-600">3 hours ago</p></div>
+                      <div class="flex-1 min-w-0"><p class="text-[10px] font-semibold text-gray-300 truncate">Invoice #1042</p><p class="text-[8px] text-gray-500">3 hours ago</p></div>
                       <span class="text-[10px] font-bold text-emerald-400">+$8,750</span>
                     </div>
                   </div>
                 </div>
-                <div class="col-span-2 bg-white/[0.02] rounded-xl p-3 border border-white/[0.04]">
-                  <p class="text-[9px] text-gray-600 font-medium uppercase tracking-wider mb-3">Breakdown</p>
+                <div class="col-span-2 bg-white/[0.03] rounded-xl p-3 border border-white/[0.05]">
+                  <p class="text-[9px] text-gray-500 font-medium uppercase tracking-wider mb-3">Breakdown</p>
                   <div class="flex items-center justify-center mb-3">
                     <svg viewBox="0 0 80 80" class="w-16 h-16">
-                      <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(255,255,255,0.04)" stroke-width="7"/>
+                      <circle cx="40" cy="40" r="30" fill="none" stroke="rgba(255,255,255,0.05)" stroke-width="7"/>
                       <circle cx="40" cy="40" r="30" fill="none" stroke="#6366f1" stroke-width="7" stroke-dasharray="65 124" stroke-dashoffset="0" transform="rotate(-90 40 40)" stroke-linecap="round"/>
                       <circle cx="40" cy="40" r="30" fill="none" stroke="#8b5cf6" stroke-width="7" stroke-dasharray="38 151" stroke-dashoffset="-65" transform="rotate(-90 40 40)" stroke-linecap="round"/>
                       <circle cx="40" cy="40" r="30" fill="none" stroke="#a78bfa" stroke-width="7" stroke-dasharray="20 169" stroke-dashoffset="-103" transform="rotate(-90 40 40)" stroke-linecap="round"/>
                     </svg>
                   </div>
                   <div class="space-y-1.5">
-                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Ops 52%</span><span class="text-[8px] text-gray-600">$22.5K</span></div>
-                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span>Salary 31%</span><span class="text-[8px] text-gray-600">$13.4K</span></div>
-                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-500"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span>Other 17%</span><span class="text-[8px] text-gray-600">$7.3K</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-400"><span class="w-1.5 h-1.5 rounded-full bg-indigo-500"></span>Ops 52%</span><span class="text-[8px] text-gray-500">$22.5K</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-400"><span class="w-1.5 h-1.5 rounded-full bg-purple-500"></span>Salary 31%</span><span class="text-[8px] text-gray-500">$13.4K</span></div>
+                    <div class="flex items-center justify-between"><span class="flex items-center gap-1.5 text-[8px] text-gray-400"><span class="w-1.5 h-1.5 rounded-full bg-purple-300"></span>Other 17%</span><span class="text-[8px] text-gray-500">$7.3K</span></div>
                   </div>
                 </div>
               </div>
@@ -601,7 +597,7 @@
             <div class="glass-strong rounded-2xl px-4 py-3 glow-indigo">
               <div class="flex items-center gap-2.5">
                 <div class="w-9 h-9 rounded-xl bg-emerald-500/15 flex items-center justify-center"><iconify-icon icon="solar:check-circle-bold" class="text-emerald-400 text-lg"></iconify-icon></div>
-                <div><p class="text-[11px] font-bold text-white">Tax Filed!</p><p class="text-[9px] text-gray-500">GST Q4 2024</p></div>
+                <div><p class="text-[11px] font-bold text-white">Tax Filed!</p><p class="text-[9px] text-gray-400">GST Q4 2024</p></div>
               </div>
             </div>
           </div>
@@ -609,7 +605,7 @@
             <div class="glass-strong rounded-2xl px-4 py-3">
               <div class="flex items-center gap-2.5">
                 <div class="w-9 h-9 rounded-xl bg-purple-500/15 flex items-center justify-center"><iconify-icon icon="solar:magic-stick-3-bold" class="text-purple-400 text-lg"></iconify-icon></div>
-                <div><p class="text-[11px] font-bold text-white">AI Insight</p><p class="text-[9px] text-gray-500">Save $4.2K next mo</p></div>
+                <div><p class="text-[11px] font-bold text-white">AI Insight</p><p class="text-[9px] text-gray-400">Save $4.2K next mo</p></div>
               </div>
             </div>
           </div>
@@ -617,7 +613,7 @@
       </div>
     </div>
     <div class="absolute bottom-8 left-1/2 -translate-x-1/2 animate-fade-in delay-1000 hidden lg:flex flex-col items-center gap-2">
-      <span class="text-[10px] text-gray-600 font-medium uppercase tracking-widest">Scroll</span>
+      <span class="text-[10px] text-gray-500 font-medium uppercase tracking-widest">Scroll</span>
       <div class="w-5 h-8 rounded-full border border-white/10 flex items-start justify-center p-1">
         <div class="w-1 h-2 rounded-full bg-indigo-500/60 animate-bounce"></div>
       </div>
@@ -625,30 +621,30 @@
   </section>
 
   <!-- Logo Marquee -->
-  <section class="py-12 border-y border-white/[0.04] relative overflow-hidden" style="background:rgba(5,5,9,0.8);">
+  <section class="py-12 border-y border-white/[0.05] relative overflow-hidden" style="background:rgba(10,22,40,0.85);">
     <div class="max-w-7xl mx-auto px-6 lg:px-8 mb-6">
-      <p class="text-center text-[11px] text-gray-600 font-semibold uppercase tracking-[0.2em]">Trusted by forward-thinking companies</p>
+      <p class="text-center text-[11px] text-gray-500 font-semibold uppercase tracking-[0.2em]">Trusted by forward-thinking companies</p>
     </div>
     <div class="relative overflow-hidden">
-      <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#050509] to-transparent z-10"></div>
-      <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#050509] to-transparent z-10"></div>
+      <div class="absolute left-0 top-0 bottom-0 w-32 bg-gradient-to-r from-[#0a1628] to-transparent z-10"></div>
+      <div class="absolute right-0 top-0 bottom-0 w-32 bg-gradient-to-l from-[#0a1628] to-transparent z-10"></div>
       <div class="marquee-track flex items-center gap-16 whitespace-nowrap" style="width:max-content;">
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:stripe" class="text-xl"></iconify-icon> Stripe</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:shopify" class="text-xl"></iconify-icon> Shopify</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:notion" class="text-xl"></iconify-icon> Notion</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:figma" class="text-xl"></iconify-icon> Figma</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:slack" class="text-xl"></iconify-icon> Slack</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:linear" class="text-xl"></iconify-icon> Linear</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:vercel" class="text-xl"></iconify-icon> Vercel</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:intercom" class="text-xl"></iconify-icon> Intercom</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:stripe" class="text-xl"></iconify-icon> Stripe</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:shopify" class="text-xl"></iconify-icon> Shopify</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:notion" class="text-xl"></iconify-icon> Notion</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:figma" class="text-xl"></iconify-icon> Figma</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:slack" class="text-xl"></iconify-icon> Slack</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:linear" class="text-xl"></iconify-icon> Linear</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:vercel" class="text-xl"></iconify-icon> Vercel</span>
-        <span class="text-gray-700 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:intercom" class="text-xl"></iconify-icon> Intercom</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:stripe" class="text-xl"></iconify-icon> Stripe</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:shopify" class="text-xl"></iconify-icon> Shopify</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:notion" class="text-xl"></iconify-icon> Notion</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:figma" class="text-xl"></iconify-icon> Figma</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:slack" class="text-xl"></iconify-icon> Slack</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:linear" class="text-xl"></iconify-icon> Linear</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:vercel" class="text-xl"></iconify-icon> Vercel</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:intercom" class="text-xl"></iconify-icon> Intercom</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:stripe" class="text-xl"></iconify-icon> Stripe</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:shopify" class="text-xl"></iconify-icon> Shopify</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:notion" class="text-xl"></iconify-icon> Notion</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:figma" class="text-xl"></iconify-icon> Figma</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:slack" class="text-xl"></iconify-icon> Slack</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:linear" class="text-xl"></iconify-icon> Linear</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:vercel" class="text-xl"></iconify-icon> Vercel</span>
+        <span class="text-gray-600 font-display font-700 text-lg tracking-tight flex items-center gap-2"><iconify-icon icon="simple-icons:intercom" class="text-xl"></iconify-icon> Intercom</span>
       </div>
     </div>
   </section>
@@ -659,19 +655,19 @@
       <div class="sr grid grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-0">
         <div class="stat-item text-center px-4">
           <p class="font-display font-800 text-3xl lg:text-4xl text-white mb-1" data-count="2000">0</p>
-          <p class="text-xs text-gray-500 font-medium">Active Businesses</p>
+          <p class="text-xs text-gray-400 font-medium">Active Businesses</p>
         </div>
         <div class="stat-item text-center px-4">
           <p class="font-display font-800 text-3xl lg:text-4xl text-white mb-1" data-count="99.9" data-suffix="%" data-decimal="1">0</p>
-          <p class="text-xs text-gray-500 font-medium">Uptime Guarantee</p>
+          <p class="text-xs text-gray-400 font-medium">Uptime Guarantee</p>
         </div>
         <div class="stat-item text-center px-4">
           <p class="font-display font-800 text-3xl lg:text-4xl text-white mb-1" data-count="50" data-suffix="+">0</p>
-          <p class="text-xs text-gray-500 font-medium">Currencies Supported</p>
+          <p class="text-xs text-gray-400 font-medium">Currencies Supported</p>
         </div>
         <div class="stat-item text-center px-4">
           <p class="font-display font-800 text-3xl lg:text-4xl text-white mb-1" data-count="4.9" data-suffix="/5" data-decimal="1">0</p>
-          <p class="text-xs text-gray-500 font-medium">Customer Rating</p>
+          <p class="text-xs text-gray-400 font-medium">Customer Rating</p>
         </div>
       </div>
     </div>
@@ -681,14 +677,14 @@
   <section id="features" class="mesh-features py-24 lg:py-32 relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="sr text-center mb-16 lg:mb-20">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.06] mb-6">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.07] mb-6">
           <iconify-icon icon="solar:widget-2-bold" class="text-indigo-400 text-sm"></iconify-icon>
           <span class="text-[11px] font-bold text-gray-400 tracking-[0.15em] uppercase">Features</span>
         </div>
         <h2 class="font-display font-900 text-3xl sm:text-4xl lg:text-[3.2rem] tracking-tight mb-5">
           <span class="gradient-text-1">What Clacnez</span><span class="gradient-text-2"> Offers to You!</span>
         </h2>
-        <p class="text-gray-500 text-base lg:text-lg max-w-xl mx-auto font-light">Everything you need to manage your business finances efficiently.</p>
+        <p class="text-gray-400 text-base lg:text-lg max-w-xl mx-auto font-light">Everything you need to manage your business finances efficiently.</p>
       </div>
       <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
         <div class="sr bento-card md:col-span-2 lg:col-span-2 p-8 lg:p-10 group" style="transition-delay:100ms;">
@@ -698,23 +694,23 @@
                 <iconify-icon icon="solar:globe-linear" class="text-indigo-400 text-2xl"></iconify-icon>
               </div>
               <h3 class="font-display font-800 text-xl text-white mb-3">Multi Currency</h3>
-              <p class="text-sm text-gray-500 leading-relaxed max-w-md">Accept payments and manage accounts in over 50 currencies with real-time exchange rate conversion.</p>
+              <p class="text-sm text-gray-400 leading-relaxed max-w-md">Accept payments and manage accounts in over 50 currencies with real-time exchange rate conversion.</p>
               <div class="flex flex-wrap gap-2 mt-5">
-                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.03] border border-white/[0.06] text-gray-400 font-medium">USD</span>
-                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.03] border border-white/[0.06] text-gray-400 font-medium">EUR</span>
-                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.03] border border-white/[0.06] text-gray-400 font-medium">SGD</span>
-                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.03] border border-white/[0.06] text-gray-400 font-medium">GBP</span>
+                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.04] border border-white/[0.07] text-gray-400 font-medium">USD</span>
+                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.04] border border-white/[0.07] text-gray-400 font-medium">EUR</span>
+                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.04] border border-white/[0.07] text-gray-400 font-medium">SGD</span>
+                <span class="text-[10px] px-3 py-1 rounded-lg bg-white/[0.04] border border-white/[0.07] text-gray-400 font-medium">GBP</span>
                 <span class="text-[10px] px-3 py-1 rounded-lg bg-indigo-500/10 border border-indigo-500/20 text-indigo-400 font-medium">+46 more</span>
               </div>
             </div>
-            <div class="w-full lg:w-64 h-40 rounded-xl bg-white/[0.02] border border-white/[0.04] overflow-hidden relative flex-shrink-0">
+            <div class="w-full lg:w-64 h-40 rounded-xl bg-white/[0.03] border border-white/[0.05] overflow-hidden relative flex-shrink-0">
               <div class="absolute inset-0 flex items-center justify-center">
                 <div class="text-center">
-                  <p class="text-[10px] text-gray-600 mb-3">Live Exchange</p>
+                  <p class="text-[10px] text-gray-500 mb-3">Live Exchange</p>
                   <div class="space-y-2">
-                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-500">USD/SGD</span><span class="text-[10px] font-mono text-emerald-400">1.3421</span></div>
-                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-500">EUR/SGD</span><span class="text-[10px] font-mono text-emerald-400">1.4618</span></div>
-                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-500">GBP/SGD</span><span class="text-[10px] font-mono text-red-400">1.7023</span></div>
+                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-400">USD/SGD</span><span class="text-[10px] font-mono text-emerald-400">1.3421</span></div>
+                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-400">EUR/SGD</span><span class="text-[10px] font-mono text-emerald-400">1.4618</span></div>
+                    <div class="flex items-center justify-between px-4"><span class="text-[10px] text-gray-400">GBP/SGD</span><span class="text-[10px] font-mono text-red-400">1.7023</span></div>
                   </div>
                 </div>
               </div>
@@ -730,9 +726,9 @@
             <iconify-icon icon="solar:magic-stick-3-linear" class="text-purple-400 text-2xl"></iconify-icon>
           </div>
           <h3 class="font-display font-800 text-xl text-white mb-3">AI Assistant</h3>
-          <p class="text-sm text-gray-500 leading-relaxed mb-5">Intelligent recommendations, anomaly detection, and automated categorization.</p>
+          <p class="text-sm text-gray-400 leading-relaxed mb-5">Intelligent recommendations, anomaly detection, and automated categorization.</p>
           <div class="space-y-2.5">
-            <div class="bg-white/[0.03] rounded-xl rounded-tl-sm px-3 py-2 border border-white/[0.04]"><p class="text-[10px] text-gray-400">Analyze my Q4 spending</p></div>
+            <div class="bg-white/[0.04] rounded-xl rounded-tl-sm px-3 py-2 border border-white/[0.05]"><p class="text-[10px] text-gray-400">Analyze my Q4 spending</p></div>
             <div class="bg-indigo-500/10 rounded-xl rounded-tr-sm px-3 py-2 border border-indigo-500/15 ml-4"><p class="text-[10px] text-indigo-300">Ops costs rose 12% — found $4.2K in savings 🎯</p></div>
           </div>
         </div>
@@ -741,28 +737,28 @@
             <iconify-icon icon="solar:chart-2-linear" class="text-blue-400 text-2xl"></iconify-icon>
           </div>
           <h3 class="font-display font-800 text-xl text-white mb-3">Real-time Analytics</h3>
-          <p class="text-sm text-gray-500 leading-relaxed">Monitor cash flow, profit margins, and key metrics with interactive live dashboards.</p>
+          <p class="text-sm text-gray-400 leading-relaxed">Monitor cash flow, profit margins, and key metrics with interactive live dashboards.</p>
         </div>
         <div class="sr bento-card p-8 group" style="transition-delay:400ms;">
           <div class="f-icon w-14 h-14 rounded-2xl bg-emerald-500/10 border border-emerald-500/20 flex items-center justify-center mb-6" style="--icon-glow:rgba(16,185,129,0.3);">
             <iconify-icon icon="solar:wallet-money-linear" class="text-emerald-400 text-2xl"></iconify-icon>
           </div>
           <h3 class="font-display font-800 text-xl text-white mb-3">Expense Tracking</h3>
-          <p class="text-sm text-gray-500 leading-relaxed">Snap receipts, auto-categorize expenses, and set budget limits to keep spending in check.</p>
+          <p class="text-sm text-gray-400 leading-relaxed">Snap receipts, auto-categorize expenses, and set budget limits to keep spending in check.</p>
         </div>
         <div class="sr bento-card p-8 group" style="transition-delay:500ms;">
           <div class="f-icon w-14 h-14 rounded-2xl bg-amber-500/10 border border-amber-500/20 flex items-center justify-center mb-6" style="--icon-glow:rgba(245,158,11,0.3);">
             <iconify-icon icon="solar:document-text-linear" class="text-amber-400 text-2xl"></iconify-icon>
           </div>
           <h3 class="font-display font-800 text-xl text-white mb-3">Automated Reporting</h3>
-          <p class="text-sm text-gray-500 leading-relaxed">Generate P&L statements, balance sheets, and cash flow reports on any schedule.</p>
+          <p class="text-sm text-gray-400 leading-relaxed">Generate P&L statements, balance sheets, and cash flow reports on any schedule.</p>
         </div>
         <div class="sr bento-card md:col-span-2 lg:col-span-1 p-8 group" style="transition-delay:600ms;">
           <div class="f-icon w-14 h-14 rounded-2xl bg-rose-500/10 border border-rose-500/20 flex items-center justify-center mb-6" style="--icon-glow:rgba(244,63,94,0.3);">
             <iconify-icon icon="solar:clipboard-check-linear" class="text-rose-400 text-2xl"></iconify-icon>
           </div>
           <h3 class="font-display font-800 text-xl text-white mb-3">Tax Filing</h3>
-          <p class="text-sm text-gray-500 leading-relaxed">Auto-calculate GST, generate tax reports, and file directly to IRAS with compliant formats.</p>
+          <p class="text-sm text-gray-400 leading-relaxed">Auto-calculate GST, generate tax reports, and file directly to IRAS with compliant formats.</p>
         </div>
       </div>
     </div>
@@ -772,25 +768,25 @@
   <section class="py-24 lg:py-32 relative overflow-hidden">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
       <div class="sr text-center mb-16 lg:mb-20">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.06] mb-6">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.07] mb-6">
           <iconify-icon icon="solar:medal-star-bold" class="text-indigo-400 text-sm"></iconify-icon>
           <span class="text-[11px] font-bold text-gray-400 tracking-[0.15em] uppercase">Why Clacnez</span>
         </div>
         <h2 class="font-display font-900 text-3xl sm:text-4xl lg:text-[3.2rem] tracking-tight mb-5">
           <span class="gradient-text-1">Why Choose</span><span class="gradient-text-2"> Clacnez?</span>
         </h2>
-        <p class="text-gray-500 text-base lg:text-lg max-w-xl mx-auto font-light">Built to be the most intuitive and affordable accounting solution.</p>
+        <p class="text-gray-400 text-base lg:text-lg max-w-xl mx-auto font-light">Built to be the most intuitive and affordable accounting solution.</p>
       </div>
       <div class="grid md:grid-cols-2 gap-6 max-w-5xl mx-auto">
         <div class="sr-left" style="transition-delay:200ms;">
           <div class="bento-card p-10 lg:p-12 group h-full">
-            <div class="absolute top-0 right-0 w-48 h-48 bg-indigo-500/[0.04] rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-0 right-0 w-48 h-48 bg-indigo-500/[0.05] rounded-full blur-3xl pointer-events-none"></div>
             <div class="relative z-10">
               <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-indigo-500/20 to-purple-500/10 border border-indigo-500/20 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
                 <iconify-icon icon="solar:hand-heart-linear" class="text-indigo-400 text-4xl"></iconify-icon>
               </div>
               <h3 class="font-display font-900 text-2xl lg:text-3xl text-white mb-4">Super User Friendly</h3>
-              <p class="text-gray-500 leading-relaxed mb-8">No accounting degree required. Get started in under 5 minutes.</p>
+              <p class="text-gray-400 leading-relaxed mb-8">No accounting degree required. Get started in under 5 minutes.</p>
               <div class="space-y-3">
                 <div class="flex items-center gap-3 group/item"><div class="w-6 h-6 rounded-lg bg-indigo-500/15 flex items-center justify-center flex-shrink-0 group-hover/item:bg-indigo-500/25 transition-colors"><iconify-icon icon="solar:check-read-linear" class="text-indigo-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400 group-hover/item:text-gray-300 transition-colors">Zero learning curve</span></div>
                 <div class="flex items-center gap-3 group/item"><div class="w-6 h-6 rounded-lg bg-indigo-500/15 flex items-center justify-center flex-shrink-0 group-hover/item:bg-indigo-500/25 transition-colors"><iconify-icon icon="solar:check-read-linear" class="text-indigo-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400 group-hover/item:text-gray-300 transition-colors">Drag & drop receipt scanning</span></div>
@@ -801,13 +797,13 @@
         </div>
         <div class="sr-right" style="transition-delay:400ms;">
           <div class="bento-card p-10 lg:p-12 group h-full">
-            <div class="absolute top-0 right-0 w-48 h-48 bg-emerald-500/[0.04] rounded-full blur-3xl pointer-events-none"></div>
+            <div class="absolute top-0 right-0 w-48 h-48 bg-emerald-500/[0.05] rounded-full blur-3xl pointer-events-none"></div>
             <div class="relative z-10">
               <div class="w-20 h-20 rounded-3xl bg-gradient-to-br from-emerald-500/20 to-teal-500/10 border border-emerald-500/20 flex items-center justify-center mb-8 group-hover:scale-110 transition-transform duration-500">
                 <iconify-icon icon="solar:tag-price-linear" class="text-emerald-400 text-4xl"></iconify-icon>
               </div>
               <h3 class="font-display font-900 text-2xl lg:text-3xl text-white mb-4">Unbeatable Price</h3>
-              <p class="text-gray-500 leading-relaxed mb-8">Just SGD 19/month. No tiered pricing, no per-user fees, no hidden charges.</p>
+              <p class="text-gray-400 leading-relaxed mb-8">Just SGD 19/month. No tiered pricing, no per-user fees, no hidden charges.</p>
               <div class="space-y-3">
                 <div class="flex items-center gap-3 group/item"><div class="w-6 h-6 rounded-lg bg-emerald-500/15 flex items-center justify-center flex-shrink-0 group-hover/item:bg-emerald-500/25 transition-colors"><iconify-icon icon="solar:check-read-linear" class="text-emerald-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400 group-hover/item:text-gray-300 transition-colors">No hidden fees</span></div>
                 <div class="flex items-center gap-3 group/item"><div class="w-6 h-6 rounded-lg bg-emerald-500/15 flex items-center justify-center flex-shrink-0 group-hover/item:bg-emerald-500/25 transition-colors"><iconify-icon icon="solar:check-read-linear" class="text-emerald-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400 group-hover/item:text-gray-300 transition-colors">Unlimited users included</span></div>
@@ -822,30 +818,30 @@
 
   <!-- Pricing -->
   <section id="pricing" class="py-24 lg:py-32 relative overflow-hidden">
-    <div class="absolute inset-0"><div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-indigo-500/[0.03] rounded-full blur-3xl pointer-events-none"></div></div>
+    <div class="absolute inset-0"><div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[800px] h-[800px] bg-indigo-500/[0.04] rounded-full blur-3xl pointer-events-none"></div></div>
     <div class="max-w-7xl mx-auto px-6 lg:px-8 relative z-10">
       <div class="sr text-center mb-16">
-        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.06] mb-6">
+        <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.07] mb-6">
           <iconify-icon icon="solar:tag-price-bold" class="text-indigo-400 text-sm"></iconify-icon>
           <span class="text-[11px] font-bold text-gray-400 tracking-[0.15em] uppercase">Pricing</span>
         </div>
         <h2 class="font-display font-900 text-3xl sm:text-4xl lg:text-[3.2rem] tracking-tight mb-5">
           <span class="gradient-text-1">Simplify Your Accounting</span><br><span class="gradient-text-2">with Clacnez</span>
         </h2>
-        <p class="text-gray-500 text-base lg:text-lg max-w-xl mx-auto font-light">One plan, everything you need. No hidden fees.</p>
+        <p class="text-gray-400 text-base lg:text-lg max-w-xl mx-auto font-light">One plan, everything you need. No hidden fees.</p>
       </div>
       <div class="sr-scale max-w-lg mx-auto" style="transition-delay:200ms;">
         <div class="pricing-card-glow rounded-[28px] relative">
-          <div class="bg-[#0a0a14] rounded-[27px] p-8 lg:p-10 relative overflow-hidden">
-            <div class="absolute inset-0 opacity-[0.03]" style="background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);background-size:200% 100%;animation:shimmer 3s ease-in-out infinite;"></div>
+          <div class="bg-[#0f1f35] rounded-[27px] p-8 lg:p-10 relative overflow-hidden">
+            <div class="absolute inset-0 opacity-[0.04]" style="background:linear-gradient(90deg,transparent,rgba(255,255,255,0.5),transparent);background-size:200% 100%;animation:shimmer 3s ease-in-out infinite;"></div>
             <div class="relative z-10">
               <div class="flex items-center justify-between mb-8">
                 <div class="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-full bg-indigo-500/10 border border-indigo-500/20"><iconify-icon icon="solar:star-bold" class="text-indigo-400 text-xs"></iconify-icon><span class="text-[10px] font-bold text-indigo-300 tracking-wide uppercase">Most Popular</span></div>
                 <span class="text-[10px] font-bold text-emerald-400 bg-emerald-500/10 px-3 py-1.5 rounded-full border border-emerald-500/20">SAVE 17%</span>
               </div>
               <div class="mb-8">
-                <div class="flex items-baseline gap-2 mb-2"><span class="text-5xl lg:text-6xl font-display font-900 text-white">SGD 19</span><span class="text-lg text-gray-600 font-medium">/month</span></div>
-                <p class="text-sm text-gray-600">Billed annually. <span class="line-through text-gray-700">SGD 23/month</span> monthly.</p>
+                <div class="flex items-baseline gap-2 mb-2"><span class="text-5xl lg:text-6xl font-display font-900 text-white">SGD 19</span><span class="text-lg text-gray-500 font-medium">/month</span></div>
+                <p class="text-sm text-gray-500">Billed annually. <span class="line-through text-gray-600">SGD 23/month</span> monthly.</p>
               </div>
               <div class="space-y-4 mb-10">
                 <div class="flex items-center gap-3.5"><div class="w-5 h-5 rounded-md bg-indigo-500/15 flex items-center justify-center flex-shrink-0"><iconify-icon icon="solar:check-read-bold" class="text-indigo-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400">Unlimited invoices & bills</span></div>
@@ -855,7 +851,7 @@
                 <div class="flex items-center gap-3.5"><div class="w-5 h-5 rounded-md bg-indigo-500/15 flex items-center justify-center flex-shrink-0"><iconify-icon icon="solar:check-read-bold" class="text-indigo-400 text-xs"></iconify-icon></div><span class="text-sm text-gray-400">Unlimited users & priority support</span></div>
               </div>
               <button onclick="showToast('Redirecting to registration...','success')" class="w-full btn-glow py-4 rounded-2xl text-sm font-bold tracking-wide relative z-10 mb-4"><span class="relative z-10">Get Started — 30 Days Free</span></button>
-              <p class="text-center text-[11px] text-gray-700">No credit card required • Cancel anytime</p>
+              <p class="text-center text-[11px] text-gray-600">No credit card required • Cancel anytime</p>
             </div>
           </div>
         </div>
@@ -869,16 +865,16 @@
     <div class="beam-line left-[90%] top-0" style="animation-delay:2s;"></div>
     <div class="max-w-4xl mx-auto px-6 lg:px-8 relative z-10">
       <div class="sr text-center">
-        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/[0.06] rounded-full blur-[100px] pointer-events-none"></div>
+        <div class="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 w-[500px] h-[500px] bg-indigo-500/[0.08] rounded-full blur-[100px] pointer-events-none"></div>
         <div class="relative z-10">
           <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full glass border border-white/[0.08] mb-8"><iconify-icon icon="solar:rocket-2-bold" class="text-indigo-400 text-sm"></iconify-icon><span class="text-[11px] font-bold text-gray-400 tracking-[0.15em] uppercase">Get Started Today</span></div>
           <h2 class="font-display font-900 text-3xl sm:text-4xl lg:text-[3.2rem] tracking-tight text-white leading-tight mb-6">Ready to Transform Your<br><span class="gradient-text-2">Financial Management?</span></h2>
-          <p class="text-base lg:text-lg text-gray-500 mb-10 max-w-lg mx-auto leading-relaxed font-light">Join leading global businesses using Clacnez to streamline their finances.</p>
+          <p class="text-base lg:text-lg text-gray-400 mb-10 max-w-lg mx-auto leading-relaxed font-light">Join leading global businesses using Clacnez to streamline their finances.</p>
           <button onclick="showToast('Redirecting to pricing...','success')" class="btn-white-solid px-10 py-4 rounded-2xl text-sm font-bold tracking-wide inline-flex items-center gap-3 mb-8">View Pricing Plans <iconify-icon icon="solar:arrow-right-linear" class="text-base"></iconify-icon></button>
-          <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[11px] text-gray-600">
-            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/60 text-sm"></iconify-icon> Free 30-day trial</span>
-            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/60 text-sm"></iconify-icon> No credit card</span>
-            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/60 text-sm"></iconify-icon> Cancel anytime</span>
+          <div class="flex flex-wrap justify-center gap-x-6 gap-y-2 text-[11px] text-gray-500">
+            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/70 text-sm"></iconify-icon> Free 30-day trial</span>
+            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/70 text-sm"></iconify-icon> No credit card</span>
+            <span class="flex items-center gap-1.5"><iconify-icon icon="solar:check-circle-linear" class="text-indigo-500/70 text-sm"></iconify-icon> Cancel anytime</span>
           </div>
         </div>
       </div>
@@ -886,28 +882,28 @@
   </section>
 
   <!-- Footer -->
-  <footer class="border-t border-white/[0.04] pt-16 pb-8 relative">
+  <footer class="border-t border-white/[0.05] pt-16 pb-8 relative">
     <div class="max-w-7xl mx-auto px-6 lg:px-8">
-      <div class="grid grid-cols-2 md:grid-cols-4 gap-10 lg:gap-16 pb-12 border-b border-white/[0.04]">
+      <div class="grid grid-cols-2 md:grid-cols-4 gap-10 lg:gap-16 pb-12 border-b border-white/[0.05]">
         <div class="col-span-2 md:col-span-1">
           <div class="flex items-center gap-2.5 mb-5">
             <div class="w-9 h-9 rounded-xl bg-gradient-to-br from-indigo-500 to-purple-600 flex items-center justify-center"><iconify-icon icon="solar:calculator-bold" class="text-white text-lg"></iconify-icon></div>
             <span class="font-display font-800 text-xl tracking-tight text-white">Clacnez</span>
           </div>
-          <p class="text-sm text-gray-600 leading-relaxed max-w-xs mb-5">User-friendly cloud-based accounting software for modern businesses.</p>
+          <p class="text-sm text-gray-500 leading-relaxed max-w-xs mb-5">User-friendly cloud-based accounting software for modern businesses.</p>
           <div class="flex gap-2.5">
-            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.03] border border-white/[0.06] flex items-center justify-center hover:bg-white/[0.06] transition-all duration-300 group"><iconify-icon icon="simple-icons:x" class="text-gray-600 text-sm group-hover:text-gray-400 transition-colors"></iconify-icon></a>
-            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.03] border border-white/[0.06] flex items-center justify-center hover:bg-white/[0.06] transition-all duration-300 group"><iconify-icon icon="simple-icons:linkedin" class="text-gray-600 text-sm group-hover:text-gray-400 transition-colors"></iconify-icon></a>
-            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.03] border border-white/[0.06] flex items-center justify-center hover:bg-white/[0.06] transition-all duration-300 group"><iconify-icon icon="simple-icons:instagram" class="text-gray-600 text-sm group-hover:text-gray-400 transition-colors"></iconify-icon></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.04] border border-white/[0.07] flex items-center justify-center hover:bg-white/[0.07] transition-all duration-300 group"><iconify-icon icon="simple-icons:x" class="text-gray-500 text-sm group-hover:text-gray-300 transition-colors"></iconify-icon></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.04] border border-white/[0.07] flex items-center justify-center hover:bg-white/[0.07] transition-all duration-300 group"><iconify-icon icon="simple-icons:linkedin" class="text-gray-500 text-sm group-hover:text-gray-300 transition-colors"></iconify-icon></a>
+            <a href="#" class="w-9 h-9 rounded-xl bg-white/[0.04] border border-white/[0.07] flex items-center justify-center hover:bg-white/[0.07] transition-all duration-300 group"><iconify-icon icon="simple-icons:instagram" class="text-gray-500 text-sm group-hover:text-gray-300 transition-colors"></iconify-icon></a>
           </div>
         </div>
-        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Product</h4><ul class="space-y-3"><li><a href="#features" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">Features</a></li><li><a href="#pricing" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">Pricing</a></li></ul></div>
-        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Company</h4><ul class="space-y-3"><li><a href="#features" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">About</a></li><li><a href="#cta" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">Contact</a></li></ul></div>
-        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Legal</h4><ul class="space-y-3"><li><a href="#" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">Privacy Policy</a></li><li><a href="#" class="text-sm text-gray-600 hover:text-gray-300 transition-colors duration-300">Terms & Conditions</a></li></ul></div>
+        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Product</h4><ul class="space-y-3"><li><a href="#features" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">Features</a></li><li><a href="#pricing" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">Pricing</a></li></ul></div>
+        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Company</h4><ul class="space-y-3"><li><a href="#features" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">About</a></li><li><a href="#cta" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">Contact</a></li></ul></div>
+        <div><h4 class="text-[10px] font-bold text-gray-500 uppercase tracking-[0.2em] mb-5">Legal</h4><ul class="space-y-3"><li><a href="#" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">Privacy Policy</a></li><li><a href="#" class="text-sm text-gray-500 hover:text-gray-300 transition-colors duration-300">Terms & Conditions</a></li></ul></div>
       </div>
       <div class="pt-8 flex flex-col sm:flex-row items-center justify-between gap-4">
-        <p class="text-xs text-gray-700">© 2025 Clacnez. All rights reserved.</p>
-        <p class="text-xs text-gray-800">Crafted with precision for modern businesses</p>
+        <p class="text-xs text-gray-600">© 2025 Clacnez. All rights reserved.</p>
+        <p class="text-xs text-gray-700">Crafted with precision for modern businesses</p>
       </div>
     </div>
   </footer>
@@ -947,15 +943,15 @@
         this.vx = (Math.random() - 0.5) * 0.4;
         this.vy = (Math.random() - 0.5) * 0.4;
         this.radius = Math.random() * 1.5 + 0.5;
-        this.baseAlpha = Math.random() * 0.4 + 0.1;
+        this.baseAlpha = Math.random() * 0.5 + 0.15;
         this.alpha = this.baseAlpha;
-        // Color: mix of indigo and purple
         const colors = [
-          [99, 102, 241],   // indigo
-          [139, 92, 246],   // purple
-          [129, 140, 248],  // lighter indigo
-          [167, 139, 250],  // lighter purple
-          [59, 130, 246],   // blue
+          [99, 102, 241],
+          [59, 130, 246],
+          [129, 140, 248],
+          [139, 92, 246],
+          [167, 139, 250],
+          [96, 165, 250],
         ];
         this.color = colors[Math.floor(Math.random() * colors.length)];
         this.pulseSpeed = Math.random() * 0.02 + 0.005;
@@ -963,7 +959,6 @@
       }
 
       update(time) {
-        // Mouse interaction — gentle attraction
         const dx = mouse.x - this.x;
         const dy = mouse.y - this.y;
         const dist = Math.sqrt(dx * dx + dy * dy);
@@ -976,18 +971,15 @@
           this.alpha += (this.baseAlpha - this.alpha) * 0.05;
         }
 
-        // Pulse
-        this.alpha += Math.sin(time * this.pulseSpeed + this.pulseOffset) * 0.05;
-        this.alpha = Math.max(0.05, Math.min(0.7, this.alpha));
+        this.alpha += Math.sin(time * this.pulseSpeed + this.pulseOffset) * 0.06;
+        this.alpha = Math.max(0.08, Math.min(0.8, this.alpha));
 
-        // Damping
         this.vx *= 0.995;
         this.vy *= 0.995;
 
         this.x += this.vx;
         this.y += this.vy;
 
-        // Wrap around edges
         if (this.x < -20) this.x = canvas.width + 20;
         if (this.x > canvas.width + 20) this.x = -20;
         if (this.y < -20) this.y = canvas.height + 20;
@@ -996,12 +988,10 @@
 
       draw() {
         const [r, g, b] = this.color;
-        // Glow
         ctx.beginPath();
-        ctx.arc(this.x, this.y, this.radius * 3, 0, Math.PI * 2);
-        ctx.fillStyle = `rgba(${r},${g},${b},${this.alpha * 0.15})`;
+        ctx.arc(this.x, this.y, this.radius * 3.5, 0, Math.PI * 2);
+        ctx.fillStyle = `rgba(${r},${g},${b},${this.alpha * 0.18})`;
         ctx.fill();
-        // Core
         ctx.beginPath();
         ctx.arc(this.x, this.y, this.radius, 0, Math.PI * 2);
         ctx.fillStyle = `rgba(${r},${g},${b},${this.alpha})`;
@@ -1009,7 +999,6 @@
       }
     }
 
-    // Initialize particles
     for (let i = 0; i < PARTICLE_COUNT; i++) {
       particles.push(new Particle());
     }
@@ -1021,8 +1010,7 @@
           const dy = particles[i].y - particles[j].y;
           const dist = Math.sqrt(dx * dx + dy * dy);
           if (dist < CONNECTION_DIST) {
-            const alpha = (1 - dist / CONNECTION_DIST) * 0.12;
-            // Blend colors
+            const alpha = (1 - dist / CONNECTION_DIST) * 0.15;
             const [r1, g1, b1] = particles[i].color;
             const [r2, g2, b2] = particles[j].color;
             const r = Math.round((r1 + r2) / 2);
@@ -1038,13 +1026,12 @@
         }
       }
 
-      // Mouse connections
       for (let i = 0; i < particles.length; i++) {
         const dx = mouse.x - particles[i].x;
         const dy = mouse.y - particles[i].y;
         const dist = Math.sqrt(dx * dx + dy * dy);
         if (dist < MOUSE_RADIUS) {
-          const alpha = (1 - dist / MOUSE_RADIUS) * 0.2;
+          const alpha = (1 - dist / MOUSE_RADIUS) * 0.25;
           const [r, g, b] = particles[i].color;
           ctx.beginPath();
           ctx.moveTo(particles[i].x, particles[i].y);
@@ -1056,35 +1043,30 @@
       }
     }
 
-    // Mouse glow
     function drawMouseGlow() {
       if (mouse.x < 0) return;
-      const gradient = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 120);
-      gradient.addColorStop(0, 'rgba(99,102,241,0.04)');
-      gradient.addColorStop(0.5, 'rgba(139,92,246,0.015)');
+      const gradient = ctx.createRadialGradient(mouse.x, mouse.y, 0, mouse.x, mouse.y, 130);
+      gradient.addColorStop(0, 'rgba(99,102,241,0.06)');
+      gradient.addColorStop(0.4, 'rgba(59,130,246,0.03)');
       gradient.addColorStop(1, 'transparent');
       ctx.fillStyle = gradient;
-      ctx.fillRect(mouse.x - 120, mouse.y - 120, 240, 240);
+      ctx.fillRect(mouse.x - 130, mouse.y - 130, 260, 260);
     }
 
     let time = 0;
     function animate() {
       time++;
       ctx.clearRect(0, 0, canvas.width, canvas.height);
-
       drawMouseGlow();
       drawConnections();
-
       for (const p of particles) {
         p.update(time);
         p.draw();
       }
-
       animFrame = requestAnimationFrame(animate);
     }
     animate();
 
-    // Pause when tab is hidden
     document.addEventListener('visibilitychange', () => {
       if (document.hidden) {
         cancelAnimationFrame(animFrame);
@@ -1105,7 +1087,7 @@
     const nav = document.getElementById('navbar');
     window.addEventListener('scroll', () => {
       nav.classList.toggle('border-white/[0.08]', window.scrollY > 20);
-      nav.classList.toggle('bg-[#050509]/80', window.scrollY > 20);
+      nav.classList.toggle('bg-[#0a1628]/85', window.scrollY > 20);
     });
 
     // ========== SCROLL REVEAL ==========
@@ -1146,8 +1128,8 @@
       const t = document.createElement('div');
       const colors = { success: 'from-emerald-500 to-emerald-600', info: 'from-indigo-500 to-purple-600', error: 'from-red-500 to-red-600' };
       const icons = { success: 'solar:check-circle-bold', info: 'solar:info-circle-bold', error: 'solar:close-circle-bold' };
-      t.className = 'toast-msg flex items-center gap-3 px-5 py-4 rounded-2xl bg-[#12121e] border border-white/[0.08] shadow-2xl shadow-black/30 max-w-sm';
-      t.innerHTML = `<div class="w-8 h-8 rounded-xl bg-gradient-to-br ${colors[type]} flex items-center justify-center flex-shrink-0"><iconify-icon icon="${icons[type]}" class="text-white text-sm"></iconify-icon></div><p class="text-sm font-medium text-gray-300 flex-1">${msg}</p><button onclick="this.parentElement.remove()" class="text-gray-700 hover:text-gray-400 transition-colors flex-shrink-0"><iconify-icon icon="solar:close-circle-linear" class="text-lg"></iconify-icon></button>`;
+      t.className = 'toast-msg flex items-center gap-3 px-5 py-4 rounded-2xl bg-[#0f1f35] border border-white/[0.08] shadow-2xl shadow-black/40 max-w-sm';
+      t.innerHTML = `<div class="w-8 h-8 rounded-xl bg-gradient-to-br ${colors[type]} flex items-center justify-center flex-shrink-0"><iconify-icon icon="${icons[type]}" class="text-white text-sm"></iconify-icon></div><p class="text-sm font-medium text-gray-300 flex-1">${msg}</p><button onclick="this.parentElement.remove()" class="text-gray-600 hover:text-gray-400 transition-colors flex-shrink-0"><iconify-icon icon="solar:close-circle-linear" class="text-lg"></iconify-icon></button>`;
       c.appendChild(t);
       requestAnimationFrame(() => t.classList.add('show'));
       setTimeout(() => { t.classList.remove('show'); setTimeout(() => t.remove(), 500); }, 4000);
